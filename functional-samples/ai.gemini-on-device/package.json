@@ -11,10 +11,10 @@
   "license": "Apache 2.0",
   "devDependencies": {
     "dompurify": "3.5.1",
-    "marked": "18.4.1",
-    "@rollup/plugin-commonjs": "29.1.0",
-    "@rollup/plugin-node-resolve": "16.0.3",
-    "rollup": "4.70.0",
+    "marked": "18.4.2",
+    "@rollup/plugin-commonjs": "29.1.2",
+    "@rollup/plugin-node-resolve": "16.1.0",
+    "rollup": "4.71.1",
     "rollup-plugin-copy": "3.5.0"
   }
 }
