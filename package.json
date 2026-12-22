@@ -22,15 +22,15 @@
   "homepage": "https://github.com/GoogleChrome/chrome-extensions-samples#readme",
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "chrome-types": "0.1.468",
-    "eslint": "^10.16.0",
+    "chrome-types": "0.1.469",
+    "eslint": "^10.17.0",
     "eslint-config-prettier": "10.2.0",
-    "eslint-plugin-jest": "^29.17.2",
+    "eslint-plugin-jest": "^29.17.5",
     "eslint-plugin-prettier": "5.5.7",
     "globals": "17.15.0",
     "husky": "9.1.7",
     "lint-staged": "17.7.0",
-    "prettier": "3.10.2"
+    "prettier": "3.10.3"
   },
   "lint-staged": {
     "**/*.js": [
