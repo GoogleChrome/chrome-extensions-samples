@@ -16,7 +16,7 @@
     "typescript": "5.9.3"
   },
   "dependencies": {
-    "@babel/core": "8.1.7",
+    "@babel/core": "8.1.9",
     "typedoc": "0.28.20"
   }
 }

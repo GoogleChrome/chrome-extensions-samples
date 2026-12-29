@@ -10,8 +10,8 @@
   "keywords": [],
   "license": "Apache 2.0",
   "devDependencies": {
-    "dompurify": "3.5.1",
-    "marked": "18.4.2",
+    "dompurify": "3.5.2",
+    "marked": "18.4.4",
     "@rollup/plugin-commonjs": "29.1.2",
     "@rollup/plugin-node-resolve": "16.1.0",
     "rollup": "4.71.1",
